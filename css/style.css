@@ -1,0 +1,323 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  /* color: #222; */
+  background: #f2f2f2;
+  /* min-width: 1280px; */
+}
+
+header {
+  background: #00a3e3;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header a {
+  color: #fff;
+  margin-left: 15px;
+}
+
+header nav a {
+  color: #fff;
+  margin-left: 15px;
+  text-decoration: none;
+  padding: 10px 8px;
+}
+
+header nav a:hover {
+  background: #6e9e15;
+  border-radius: 8px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+main {
+  
+  margin: 20px 10%;
+  padding: 0 15px;
+  
+}
+
+h1 {
+  font-size: 30px;
+  margin: 0 auto;
+  text-align: center;
+  color: #00a3e3;
+}
+
+h2 {
+  font-size: 18px;
+}
+.boxjoin {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  flex: 1;
+  margin-bottom: 0;
+}
+
+.box {
+  padding: 15px;
+  flex: 0.7;
+  margin-bottom: 0;
+}
+
+.point {
+  flex: 0.3;
+}
+
+.list a {
+  display: block;
+  padding: 15px;
+  background-color: #d3cece;
+  border-radius: 8px;
+  margin: 20px 0 20px 0 ;
+  color: rgb(46, 45, 45);
+  text-decoration: none;
+  
+}
+.list a:hover{
+  background: #6e9e15;
+  color: white;
+}
+/* формы */
+.form-box {
+  max-width: 400px;
+  margin: 40px auto;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 3px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+textarea {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #00a3e3;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+textarea {
+  height: 80px;
+}
+
+#backarr{
+  text-decoration: none;
+  color: #444;
+}
+#backarr:hover{
+  color: #6b6868;
+}
+
+button,
+.btn {
+  background: #00a3e3;
+  color: #fff;
+  border-radius: 25px;
+  padding: 8px 14px;
+  font-size: 15px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 12px;
+}
+
+button:hover,
+.btn:hover {
+  background: #6e9e15;
+}
+
+.btn-gray {
+  background: #777;
+}
+
+.btn-gray:hover {
+  background: #6e9e15;
+}
+
+.error {
+  color: #ac1956;
+  margin-top: 10px;
+}
+
+.ok {
+  color: #49bb49;
+  margin-top: 10px;
+}
+
+.small {
+  font-size: 17px;
+  color: #555;
+  text-align: center;
+}
+
+
+.scheme {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  background: #e8e8e8;
+  /* border: 1px solid #888; */
+}
+
+.scheme-text {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: #777;
+  margin-top: -10px;
+}
+
+.marker {
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #8fc923;
+  color: #fff;
+  border: 2px solid #fff;
+  text-align: center;
+  line-height: 26px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0;
+  margin: 0;
+}
+
+.marker:hover {
+  background: #6e9e15;
+}
+
+/* таблицы и списки */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #bbb;
+  padding: 6px;
+  text-align: left;
+}
+
+th {
+  background: #e4e4e4;
+}
+
+
+
+/* модальное окно */
+.modal-bg {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.modal {
+  background: #fff;
+  width: 90%;
+  max-width: 450px;
+  margin: 80px auto;
+  padding: 20px;
+  border: 1px solid #555;
+}
+
+.photo {
+  width: 100%;
+  height: 150px;
+  background: #ddd;
+  border: 1px solid #aaa;
+  text-align: center;
+  line-height: 150px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1
+}
+
+.footer {
+  background: #e4e4e4;
+  border-top: 1px solid #bbb;
+  padding: 10px 0;
+  font-size: 13px;
+  color: #444;
+}
+
+.footer-inner {
+  /* max-width: 1000px; 
+  margin: 0 auto; */
+  margin: 20px 10%;
+  padding: 0 15px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer p {
+  margin: 0 0 6px;
+}
+
+.footer a {
+  color: #444;
+}
+
+.footer img {
+  margin-right: 10px;
+}
+
+@media (max-width: 600px) {
+  .footer-inner {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    display: block;
+  }
+
+  header a {
+    margin-left: 0;
+    margin-right: 12px;
+  }
+
+  .scheme {
+    height: 280px;
+  }
+  .boxjoin{
+    flex-direction: column;
+  }
+}

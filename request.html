@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Заявка — HyClever Pro-4</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="header"></header>
+
+  <main>
+    <h1>Заявка на запасные части</h1>
+
+    <div class="box">
+      <h2>Заявитель</h2>
+      <p>ФИО: <span id="u-fio"></span></p>
+      <p>Организация: <span id="u-company"></span></p>
+      <p>Телефон: <span id="u-phone"></span></p>
+      <p>Почта: <span id="u-email"></span></p>
+    </div>
+
+    <div class="box">
+      <h2>Выбранные детали</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Артикул</th>
+            <th>Наименование</th>
+            <th>Узел</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="items"></tbody>
+      </table>
+      <p><a href="catalog.html">+ Добавить ещё детали</a></p>
+    </div>
+
+    <div class="box">
+      <label for="comment">Комментарий (обязательно)</label>
+      <textarea id="comment"></textarea>
+      <button id="send">Отправить заявку</button>
+      <div id="message"></div>
+    </div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/request.js"></script>
+</body>
+</html>

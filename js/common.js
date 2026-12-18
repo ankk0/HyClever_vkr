@@ -34,12 +34,11 @@ function saveRequest(items) {
 function addToRequest(part, nodeName) {
   const items = getRequest();
   for (let i = 0; i < items.length; i++) {
-    if (items[i].id === part.id) {
+    if (items[i].article === part.article) {
       return false; // уже есть
     }
   }
   items.push({
-    id: part.id,
     article: part.article,
     name: part.name,
     node: nodeName

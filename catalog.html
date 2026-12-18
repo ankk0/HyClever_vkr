@@ -10,25 +10,46 @@
   <header id="header"></header>
 
   <main>
-    <h1>Общая схема генератора HyClever Pro-4</h1>
-    <p class="small">Выберите узел на схеме или в списке.</p>
+    <p id="back" hidden><a id="backarr" href="#">&larr; Назад к общей схеме</a></p>
+    <h1 id="title">Общая схема генератора HyClever Pro-4</h1>
+    <p class="small" id="hint">Выберите узел на схеме или в списке.</p>
 
     <div class="boxjoin">
-      
       <div class="point">
-        <h2>Узлы</h2>
+        <h2 id="list-title">Узлы</h2>
         <div class="list" id="node-list"></div>
       </div>
       <div class="box">
         <div class="scheme" id="scheme">
-          <div class="scheme-text">3D-модель генератора</div>
+          <canvas id="canvas"></canvas>
+          <div class="scheme-text" id="scheme-text">Загрузка модели...</div>
         </div>
       </div>
     </div>
   </main>
-      <footer class="footer" id="footer"></footer>
+
+  <footer class="footer" id="footer"></footer>
+
+  <!-- карточка детали -->
+  <div class="modal-bg" id="modal-bg">
+    <div class="modal">
+      <h2 id="m-name"></h2>
+      <div class="photo" id="m-photo">Изображение детали</div>
+      <p>Артикул: <b id="m-article"></b></p>
+      <p id="m-desc"></p>
+      <button id="m-add">Добавить в заявку</button>
+      <button id="m-close" class="btn-gray">Закрыть</button>
+      <div id="m-msg"></div>
+    </div>
+  </div>
+
+  <!-- Babylon.js. Потом лучше скачать файлы и положить в js/lib/, чтобы не зависеть от CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/babylonjs@7.0.0/babylon.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/babylonjs-loaders@7.0.0/babylonjs.loaders.min.js"></script>
+
   <script src="data/parts.js"></script>
   <script src="js/common.js"></script>
+  <script src="js/viewer.js"></script>
   <script src="js/catalog.js"></script>
 </body>
 </html>

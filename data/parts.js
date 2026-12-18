@@ -1,35 +1,37 @@
-// Координаты маркеров (x, y) заданы в процентах от размера схемы
+// Данные каталога.
+// Договорённость: имя объекта в 3D-модели = id узла (electrolyzer)
+// или артикул детали (TEST-001). По этим именам модель связывается с данными.
+// Заготовку для этого файла можно получить из модели: node tools/glb-to-parts.js models/generator.glb
 
 const CATALOG = {
   generator: "HyClever Pro-4",
+  model: "models/generator.glb",
   nodes: [
     {
       id: "electrolyzer",
       name: "Электролизер",
-      x: 25,
-      y: 40,
+      // spread: 1,        // насколько сильно раздвигать детали при разборке
+      // axis: [1, 0, 0],  // раздвигать только вдоль оси (для стопки ячеек)
       parts: [
-        { id: "p1", article: "TEST-001", name: "Мембрана", description: "Описание детали", x: 30, y: 30 },
-        { id: "p2", article: "TEST-002", name: "Уплотнение", description: "Описание детали", x: 60, y: 55 }
+        { article: "TEST-001", name: "Мембрана", description: "Описание детали" },
+        { article: "TEST-002", name: "Уплотнение", description: "Описание детали" }
       ]
     },
     {
       id: "separator",
       name: "Газожидкостный сепаратор",
-      x: 55,
-      y: 25,
       parts: [
-        { id: "p3", article: "TEST-003", name: "Датчик уровня", description: "Описание детали", x: 40, y: 40 },
-        { id: "p4", article: "TEST-004", name: "Клапан", description: "Описание детали", x: 70, y: 60 }
+        { article: "TEST-003", name: "Датчик уровня", description: "Описание детали" },
+        { article: "TEST-004", name: "Клапан", description: "Описание детали" }
       ]
     },
     {
       id: "dryer",
       name: "Блок осушки",
-      x: 75,
-      y: 60,
       parts: [
-        { id: "p5", article: "TEST-005", name: "Фильтр", description: "Описание детали", x: 50, y: 50 }
+        // photo: "img/parts/TEST-005.webp" - необязательно
+        // shell: true - корпус: при разборке становится полупрозрачным
+        { article: "TEST-005", name: "Фильтр", description: "Описание детали" }
       ]
     }
   ]
